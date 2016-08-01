@@ -10,4 +10,5 @@ Runs: 273150 - 275376
 276315 - 276811  
 
 
-![](https://fiorendi.web.cern.ch/fiorendi/BPH_HLT/L1Seeds_BPH_evo.png)
+table with L1 seeds here  
+https://fiorendi.web.cern.ch/fiorendi/BPH_HLT/L1Seeds_BPH_evo.png
