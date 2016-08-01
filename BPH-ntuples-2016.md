@@ -8,6 +8,7 @@ Runs: 273150 - 275376
 
 **Run2016D**  
 276315 - 276811  
+/store/group/phys_muon/fiorendi/13TeV/TnP_BPH/Charmonium/sum_TnP_2016D.root      
 
 
 table with L1 seeds here  
